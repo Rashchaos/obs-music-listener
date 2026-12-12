@@ -30,4 +30,4 @@ A lightweight, fully autonomous background utility for Windows that detects curr
 * **X (Twitter):** [@RASHCHA0S](https://x.com)
 * **Patreon:** [https://patreon.com](https://patreon.com)
 * **Boosty:** [boosty.to/rashcha0s](https://boosty.to)
-* **Discord:** `rash4811` ([Profile](https://discord.com))
+* **Discord:** `rash4811` ([[Profile](https://discord.com](https://discord.com/users/356419164317024256)))
