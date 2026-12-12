@@ -23,3 +23,11 @@ A lightweight, fully autonomous background utility for Windows that detects curr
 • music_watcher.vbs — silent background trigger monitoring obs64.exe.
 • install_autostart.bat — one-click Windows Startup installer.
 • now_playing.txt — live-updating text file read by OBS.
+
+---
+
+### 👤 Author & Links
+* **X (Twitter):** [@RASHCHA0S](https://x.com)
+* **Patreon:** [https://patreon.com](https://patreon.com)
+* **Boosty:** [boosty.to/rashcha0s](https://boosty.to)
+* **Discord:** `rash4811` ([Profile](https://discord.com))
