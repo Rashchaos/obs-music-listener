@@ -14,7 +14,7 @@ A lightweight, fully autonomous background utility for Windows that detects curr
 
 1. Extract the Music-listener folder anywhere on your drive.
 2. Double-click install_autostart.bat to register the background watcher in Windows Startup and launch it immediately.
-3. Open OBS Studio, add a Text (GDI+) source, and check Read from file.
+3. Open OBS Studio, add a Text (GDI+) source, and check Read from file. (better use Segoe UI Symbol Regular font)
 4. Browse and select now_playing.txt inside your Music-listener folder.
 
 📂 Project Structure
